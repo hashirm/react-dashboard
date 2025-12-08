@@ -5,7 +5,7 @@ import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import {tokens} from "../../theme";
-import { Expand } from "@mui/icons-material";
+
 
 const FAQ = () => {
     const theme = useTheme();
